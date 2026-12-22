@@ -1,0 +1,28 @@
+{
+  "name": "excel-reconciliation-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit Excel (.xlsx) bank reconciliation workbooks for formula errors (#REF!, #VALUE!, #NAME?, #N/A, #DIV/0!), external links, hidden sheets, and embedded VBA macros.",
+  "type": "module",
+  "bin": {
+    "excel-reconciliation-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "excel",
+    "xlsx",
+    "bank-reconciliation",
+    "accounting",
+    "bookkeeping",
+    "audit",
+    "spreadsheet",
+    "cli"
+  ],
+  "author": "PDFFields (https://www.pdffields.com)",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/bank-reconciliation-excel",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
